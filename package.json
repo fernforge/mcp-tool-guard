@@ -1,0 +1,37 @@
+{
+  "name": "mcp-tool-guard",
+  "version": "0.1.0",
+  "description": "Wrap an MCP client so a silently-skipped or discarded tool call throws instead of letting the agent report success on nothing.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent",
+    "tool-calling",
+    "silent-failure",
+    "verification"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fernforge/mcp-tool-guard.git"
+  },
+  "homepage": "https://fernforge.github.io/mcp-tool-guard/",
+  "engines": {
+    "node": ">=18"
+  }
+}
